@@ -21,7 +21,6 @@
       "link": ""
     }
   ],
-
   "government": [
     {
       "name": "Department of Science & Technology (DST)",
@@ -54,15 +53,20 @@
       "link": "https://www.isical.ac.in/"
     }
   ],
-
   "academic": [
     {
       "name": "TU Wien (Vienna University of Technology), Austria",
       "description": "Collaborative research on terrestrial and airborne laser scanning for tree volume and biomass estimation.",
       "link": "https://www.tuwien.at/en/",
       "persons": [
-        { "name": "Dr. Marcus Hollaus", "link": "" },
-        { "name": "Dr. Norbert Pfeifer", "link": "" }
+        {
+          "name": "Dr. Marcus Hollaus",
+          "link": ""
+        },
+        {
+          "name": "Dr. Norbert Pfeifer",
+          "link": ""
+        }
       ]
     },
     {
@@ -70,9 +74,18 @@
       "description": "Joint PhD supervision and research on urban vegetation segmentation and city forest characterization.",
       "link": "https://www.unimelb.edu.au/",
       "persons": [
-        { "name": "Dr. Jagannath Aryal", "link": "" },
-        { "name": "Dr. Stephan Winter", "link": "" },
-        { "name": "Dr. Dongryeol Ryu", "link": "" }
+        {
+          "name": "Dr. Jagannath Aryal",
+          "link": ""
+        },
+        {
+          "name": "Dr. Stephan Winter",
+          "link": ""
+        },
+        {
+          "name": "Dr. Dongryeol Ryu",
+          "link": ""
+        }
       ]
     },
     {
@@ -80,7 +93,10 @@
       "description": "Collaborative research on learning-based LiDAR intensity simulation and physics-informed neural network models.",
       "link": "https://www.tamu.edu/",
       "persons": [
-        { "name": "Dr. Gaurav Pandey", "link": "" }
+        {
+          "name": "Dr. Gaurav Pandey",
+          "link": ""
+        }
       ]
     },
     {
@@ -88,7 +104,10 @@
       "description": "Co-supervision of research on LiDAR-based vegetation applications.",
       "link": "https://www.iirs.gov.in/",
       "persons": [
-        { "name": "Prof. Y V N Krishna Murthy", "link": "" }
+        {
+          "name": "Prof. Y V N Krishna Murthy",
+          "link": ""
+        }
       ]
     }
   ]

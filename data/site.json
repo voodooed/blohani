@@ -1,0 +1,165 @@
+{
+  "site": {
+    "name": "LiDAR@IITK",
+    "institute": "IIT Kanpur",
+    "top_bar": "LiDAR@IITK · DEPT. OF CIVIL ENGINEERING · IIT KANPUR",
+    "footer_about": "Advancing research and innovation in LiDAR, autonomous systems, simulation, geospatial technologies, and spatial intelligence. Department of Civil Engineering, IIT Kanpur.",
+    "copyright": "© LiDAR@IITK, IIT Kanpur. All rights reserved."
+  },
+  "contact": {
+    "email": "blohani@iitk.ac.in",
+    "phone": "+91-512-392 7413",
+    "office": "503, ESB-1, IIT Kanpur, Kanpur 208 016, India",
+    "map_link": "https://maps.app.goo.gl/fbndeG4evLULTEZJ9",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1785.6!2d80.2305441!3d26.5157476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c37e1e9a7a0c7%3A0x4ccd852d94617864!2sEngineering%20Science%20Building%201!5e0!3m2!1sen!2sin!4v1798070400000!5m2!1sen!2sin",
+    "hours": "Monday – Friday, 9:30 AM – 5:30 PM IST. Visits by prior appointment are recommended."
+  },
+  "footer_links": [
+    {
+      "name": "IIT Kanpur",
+      "link": "https://www.iitk.ac.in"
+    },
+    {
+      "name": "Dept. of Civil Engineering",
+      "link": "https://www.iitk.ac.in/ce/"
+    }
+  ],
+  "home": {
+    "title": "Advancing Research and Innovation in",
+    "title_highlight": "LiDAR Technologies",
+    "intro": "For more than two decades, the LiDAR@IITK Lab at IIT Kanpur has conducted research in LiDAR sensing, point cloud processing, mapping, geospatial intelligence, and emerging applications of laser scanning technologies. Our major focus today is autonomous vehicles and simulation.",
+    "intro_2": "Our work spans LiDAR simulation and airborne, mobile, and terrestrial laser scanning, supporting advances in autonomous systems, digital twins, geospatial science, infrastructure monitoring, environmental studies, and next-generation spatial intelligence.",
+    "picture": "",
+    "picture_caption": "",
+    "mandate_title": "Advancing LiDAR Research Through Innovation, Collaboration, and Impact",
+    "mandate_text": "Established at IIT Kanpur, LiDAR@IITK has been actively engaged in the development and application of LiDAR technologies across a wide range of domains. Over the years, the laboratory has contributed to advances in laser scanning, LiDAR simulation, autonomous vehicles, point cloud analytics, geospatial intelligence, and emerging sensing technologies through research, education, and field deployments.",
+    "quote": "This group brings together expertise spanning airborne, mobile, and terrestrial LiDAR systems, supporting interdisciplinary work in mapping, infrastructure assessment, environmental monitoring, digital twins, simulation, autonomous systems, and next-generation geospatial applications.",
+    "quote_by": "— Dr. Bharat Lohani, Principal Investigator",
+    "highlights_title": "A Legacy of Research, Innovation, and Impact",
+    "highlights_text": "Through sustained contributions to LiDAR science, simulation, autonomous systems, and geospatial technologies, LiDAR@IITK has advanced research, education, technology development, and real-world applications across diverse domains.",
+    "research_title": "Research Highlights",
+    "research_text": "{count} areas that together make the lab a complete LiDAR ecosystem — from sensors and simulation to AI, autonomous systems, and applications.",
+    "projects_title": "Featured Projects",
+    "projects_text": "Highlighting high-impact research and national-scale deployments sponsored by leading government and industry partners.",
+    "collaborations_title": "Academic, Industry, and Government Engagement",
+    "collaborations_text": "Research at our lab is strengthened through collaborations with universities, government organizations, research institutes, and industry partners working at the forefront of geospatial technologies, simulation, autonomous systems, and LiDAR applications.",
+    "invite_title": "Let's Advance LiDAR Research Together",
+    "invite_text": "Whether you are a researcher, student, industry professional, or government organization, we welcome opportunities to explore collaborative research, innovation, and real-world applications of LiDAR technologies, simulation, and autonomous systems.",
+    "highlights": [
+      {
+        "label": "Depth",
+        "title": "25+ Years of Focus",
+        "text": "Sustained research in LiDAR and its simulation since long before the technology was mainstream in India."
+      },
+      {
+        "label": "Breadth",
+        "title": "Full-Spectrum Coverage",
+        "text": "Airborne, mobile, and terrestrial scanning; from sensors and simulation through to AI, autonomous vehicles, and other applications."
+      },
+      {
+        "label": "Proof",
+        "title": "National-Scale Track Record",
+        "text": "From the Bullet Train project and Ganga river mapping to the LiDAR data simulator for ISRO's Chandrayaan-1 — real deployments, real scale."
+      },
+      {
+        "label": "Transfer",
+        "title": "Research to Enterprise",
+        "text": "Two IIT Kanpur-incubated companies translating lab research into industry products, from LiDAR mapping to simulation for autonomous systems."
+      }
+    ]
+  },
+  "research_page": {
+    "title": "Research Domains & Focus Areas",
+    "intro": "We conduct research across the LiDAR data lifecycle, from sensing and data acquisition to point cloud analytics, environmental modelling, geospatial intelligence, and digital twins, with a major focus on simulation and autonomous systems.",
+    "picture": "",
+    "domains_title": "What We Work On",
+    "domains_text": "{count} broad domains, led by autonomous systems and simulation, that make the lab a complete LiDAR ecosystem.",
+    "groups_title": "How the Lab Is Organised",
+    "groups_text": "Researchers cluster around {count} interconnected groups, with frequent cross-collaboration.",
+    "topics_title": "Active Research Topics",
+    "topics_text": "The full range of subjects under active investigation, with autonomous vehicles and simulation at the centre — new entries are added as research evolves.",
+    "invite_title": "Looking for a research collaborator?",
+    "invite_text": "Reach out to discuss joint research, sponsored projects, or PhD opportunities in LiDAR, simulation, and autonomous systems."
+  },
+  "projects_page": {
+    "title": "Sponsored & Applied Projects",
+    "intro": "Government and industry-funded work that takes LiDAR and simulation research from the lab into national infrastructure, environment, space, and defence applications.",
+    "picture": "",
+    "list_title": "Ongoing & Completed Projects",
+    "list_text": "Filter by status to see current commitments or past delivered work.",
+    "impact_title": "LiDAR at Work Across India",
+    "impact_text": "Technologies and methods from this lab have powered some of India's most significant infrastructure and environmental projects.",
+    "companies_title": "Spin Offs",
+    "companies_text": "Translating research in LiDAR, simulation, and autonomous systems into real-world technologies, applications, and industry impact."
+  },
+  "publications_page": {
+    "title": "Research Output",
+    "intro": "Peer-reviewed journal papers, conference papers, and patents from the lab, spanning LiDAR, simulation, autonomous vehicles, and geospatial science",
+    "picture": ""
+  },
+  "team_page": {
+    "title": "Researchers and Students",
+    "intro": "LiDAR@IITK brings together faculty members, researchers, doctoral scholars, postgraduate students, and undergraduate researchers working across LiDAR technologies, simulation, autonomous systems, geospatial science, and emerging spatial intelligence applications.",
+    "picture": "",
+    "researchers_title": "FARE Fellows & Postdoctoral Researchers",
+    "past_researchers_title": "Past FARE Fellows & Postdoctoral Researchers",
+    "students_title": "Students & Alumni",
+    "students_text": "Students and alumni form an integral part of the laboratory's research ecosystem, contributing to advances in LiDAR technologies, simulation, autonomous vehicles, geospatial science, and interdisciplinary applications."
+  },
+  "facilities_page": {
+    "title": "Facilities & Research Infrastructure",
+    "intro": "The laboratory's facilities support research in LiDAR technologies, simulation, autonomous systems, geospatial science, and spatial data analytics through advanced sensing systems, computing resources, software platforms, and field-deployment capabilities.",
+    "picture": "",
+    "sensors_title": "Scanning Hardware",
+    "sensors_text": "Airborne, mobile, and terrestrial scanners used across the lab's projects.",
+    "vehicles_title": "Vehicles & Mounts",
+    "vehicles_text": "Platforms used for mobile and vehicle-mounted LiDAR data acquisition.",
+    "datasets_title": "Published & In-House Datasets",
+    "datasets_text": "Labelled point cloud datasets produced by the lab for urban mapping, forestry, and simulation research, several released openly for the research community.",
+    "computing_title": "Computing Infrastructure",
+    "computing_text": "Hardware supporting deep learning, simulation for autonomous systems, and large-scale point cloud processing.",
+    "platforms_title": "Software & Simulation Tools",
+    "platforms_text": "In-house platforms, from LiDAR and autonomous vehicle simulators to point cloud tools, developed and maintained by the lab, used by researchers worldwide."
+  },
+  "collaborations_page": {
+    "title": "Industry, Government & Academic Partners",
+    "intro": "Over the years, we have engaged with government agencies, industry leaders, research institutions, and academic partners through collaborative research, technology development, training, and field applications of LiDAR, simulation, autonomous systems, and geospatial technologies.",
+    "picture": "",
+    "government_title": "Government Agencies",
+    "government_text": "National missions, departments, and statutory bodies the lab has supported with LiDAR survey, mapping, and simulation expertise.",
+    "industry_title": "Industry Partners",
+    "industry_text": "Companies engaged in consulting, technology transfer, or joint development with the lab, from LiDAR mapping to simulation for autonomous systems.",
+    "academic_title": "Academic Collaborators",
+    "academic_text": "International universities and institutes co-supervising research and co-authoring publications in LiDAR, simulation, and geospatial science.",
+    "invite_title": "Want to collaborate with the lab?",
+    "invite_text": "Whether it's a joint research proposal, a simulation or autonomous systems project, a consulting engagement, or a data partnership — let's talk."
+  },
+  "news_page": {
+    "title": "Latest from the Lab",
+    "intro": "Achievements, awards, patents, and industry milestones from the Lab, in LiDAR, simulation, and autonomous systems.",
+    "picture": "",
+    "news_title": "News Feed",
+    "events_title": "Events",
+    "events_text": "Talks, seminars, and lab-hosted events.",
+    "workshops_title": "Workshops",
+    "workshops_text": "Hands-on workshops on LiDAR data acquisition, processing, simulation, and applications.",
+    "invite_title": "Have a LiDAR query or collaboration in mind?",
+    "invite_text": "Reach out — we cover the full spectrum of LiDAR research, technology, and applications, from simulation to autonomous systems."
+  },
+  "contact_page": {
+    "title": "Get in Touch",
+    "intro": "We welcome inquiries related to research collaborations, consulting, student opportunities, LiDAR technologies, simulation, autonomous systems, geospatial science, and interdisciplinary applications.",
+    "picture": "",
+    "form_title": "Send Us a Message",
+    "form_intro": "We welcome inquiries related to research collaborations, academic interactions, student opportunities, LiDAR technologies, simulation, autonomous systems, and geospatial applications.",
+    "reply_note": "We typically respond within 2–3 working days.",
+    "form_subjects": [
+      "Research Collaboration",
+      "Industry Partnership",
+      "PhD / MTech Admission Query",
+      "LiDAR Technical Query",
+      "Media / Press",
+      "Other"
+    ]
+  }
+}

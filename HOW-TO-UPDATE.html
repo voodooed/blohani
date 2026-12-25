@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>How to update the LiDAR@IITK website</title>
+<link rel="icon" href="css/img/iitk.ico" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="apple-touch-icon" href="css/img/iitk-192.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; color: #41576A; background: #F4F8FB; }
+  main { max-width: 820px; margin: 32px auto; padding: 40px 48px 56px; background: #fff; border: 1px solid #D5E0E9; border-radius: 12px; }
+  h1, h2, h3, b { color: #1E2E3E; line-height: 1.3; }
+  h1 { font-size: 1.75rem; margin: 0 0 12px; }
+  h2 { font-size: 1.3rem; margin: 44px 0 10px; padding-top: 20px; border-top: 1px solid #D5E0E9; }
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  p { margin: 0 0 12px; } ol, ul { padding-left: 24px; margin: 0 0 14px; } li { margin-bottom: 7px; }
+  a { color: #2D4F73; font-weight: 600; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; background: #EDF3F7; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  pre { font: 14px/1.5 ui-monospace, Consolas, monospace; background: #F4F8FB; border: 1px solid #D5E0E9; border-radius: 8px; padding: 12px 16px; margin: 0 0 14px; white-space: pre-wrap; overflow-wrap: anywhere; color: #1E2E3E; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 14px; } td, th { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid #D5E0E9; } th { color: #1E2E3E; } td:first-child { width: 37%; }
+  .toc { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 18px; } .toc li { margin: 0; }
+  .note { background: #FFF6DC; border: 1px solid #EBD694; border-radius: 8px; padding: 14px 18px 6px; margin: 18px 0; } .note h3 { margin-top: 0; }
+  @media (max-width: 700px) { main { margin: 0; border: 0; border-radius: 0; padding: 24px 20px 40px; } }
+  @media print { body { background: #fff; } main { border: 0; margin: 0; padding: 0; max-width: none; } h2 { break-after: avoid; } pre, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>How to update the LiDAR@IITK website</h1>
+<p>Everything that changes on the website (people, papers, projects, news, page texts, contact details) is kept in the <code>data</code> folder. You change it by filling in forms in <a href="editor.html">editor.html</a>, and then upload the changed files. You do not need to touch any code.</p>
+<ul class="toc">
+  <li><a href="#change">Make a change</a></li>
+  <li><a href="#graduate">When a student graduates or a fellow leaves</a></li>
+  <li><a href="#scholar">Papers from Google Scholar</a></li>
+  <li><a href="#pictures">Pictures of your own</a></li>
+  <li><a href="#upload">Put the changes online</a></li>
+  <li><a href="#problems">If something goes wrong</a></li>
+  <li><a href="#by-hand">Editing the files by hand</a></li>
+</ul>
+
+<h2 id="change">Make a change</h2>
+<ol>
+  <li>On your computer, open the website folder and double-click <code>editor.html</code>. Use Chrome or Edge. If another browser opens, right-click the file, choose <b>Open with</b>, and pick Chrome or Edge.</li>
+  <li>Press <b>Open website folder</b>, choose that same folder, and allow the browser to view and save changes.</li>
+  <li>Choose a section on the left. Press the <b>Add</b> button for a new entry, or click an entry to change it.</li>
+  <li>Press <b>Preview</b> to see the page with your changes. Visitors do not see them yet.</li>
+  <li>Press <b>Save</b>. The editor then lists the files to <a href="#upload">upload</a>.</li>
+</ol>
+<p>Good to know:</p>
+<ul>
+  <li><b>Check</b> next to an entry means that something is missing or looks mistyped. Open the entry to see what.</li>
+  <li><b>Undo</b> takes back your changes one by one, as long as the editor stays open.</li>
+  <li>The website sorts by itself: the newest papers, news and alumni come first, and ongoing projects come before completed ones. An event disappears once its date has passed.</li>
+  <li>For a photo, choose any JPG or PNG. The editor makes it smaller and stores it in the right folder.</li>
+  <li>If the lab moves, open <b>Contact details</b> and change <b>Office address</b>, <b>Google Maps link</b> and <b>Map</b>.</li>
+</ul>
+
+<h2 id="graduate">When a student graduates or a fellow leaves</h2>
+<ol>
+  <li>Open <b>Students and alumni</b> and press <b>Mark as graduated</b> next to the name.</li>
+  <li>Enter the year and, if you know it, the current position and affiliation, for example "Assistant Professor, IIT Guwahati".</li>
+  <li>Press <b>Move to alumni</b>, then <b>Save</b>.</li>
+</ol>
+<p>The student leaves the current list and appears under the alumni. There is nothing to delete or type again.</p>
+<ul>
+  <li><b>Current positions of the alumni:</b> in <b>Students and alumni</b> open the last tab, <b>Where alumni are now</b>, and type the position next to the name. The Team page shows it as "Now: …". Lines can stay empty until you know more.</li>
+  <li><b>Staying in the lab as a fellow:</b> also add the person under <b>Fellows and postdocs</b> with the same name. If you leave the photo, email or links empty there, they are taken from the alumni entry.</li>
+  <li><b>A fellow or postdoc leaves:</b> open <b>Fellows and postdocs</b> and press <b>Mark as past</b> next to the name. The Team page then shows the person among the past fellows.</li>
+</ul>
+
+<h2 id="scholar">Papers from Google Scholar</h2>
+<p>Google does not let websites read a Scholar profile automatically, so it takes one copy and paste:</p>
+<ol>
+  <li>In the editor open <b>Publications</b>, then the tab <b>Google Scholar</b>, and click <b>Open the Google Scholar profile</b>.</li>
+  <li>On that page press Ctrl+A, then Ctrl+C. Come back to the editor, click in the box and press Ctrl+V.</li>
+  <li>The citations, h-index and i10-index are now updated, and the papers that are not on the website yet are listed. Tick the ones you want and press <b>Add ticked papers</b>.</li>
+  <li>Google shortens long author lists and journal names. Complete the entries marked <b>Check</b>, then press <b>Save</b>.</li>
+</ol>
+
+<h2 id="pictures">Pictures of your own</h2>
+<p>The laser scans on the website are simulated. You can replace these with a real scan or a photo from the lab:</p>
+<ul>
+  <li><b>Home page:</b> open <b>Home page</b>, then the tab <b>Main picture</b>, and press <b>Choose picture</b>. Your picture takes the place of the scan that visitors can turn and scan again.</li>
+  <li><b>A research area:</b> open <b>Research areas</b>, click the area, and press <b>Choose picture</b> under <b>Your own picture</b>.</li>
+  <li><b>Top of another page:</b> open <b>Other page texts</b>, choose the page, and press <b>Choose picture</b>.</li>
+</ul>
+<p>To go back to the simulated scan, press <b>Remove</b>.</p>
+
+<h2 id="upload">Put the changes online</h2>
+<p>Saving only changes the files on your computer. To show the changes to visitors, copy the files to the institute's web server with the free program WinSCP. The Computer Centre explains it with pictures: <a href="https://www.iitk.ac.in/cc/using-winscp" target="_blank" rel="noopener">Using WinSCP</a>.</p>
+<ol>
+  <li>Open WinSCP while you are on the campus network. From outside the campus you will probably have to connect to the institute's VPN first.</li>
+  <li>Enter the host name <code>webhome.cc.iitk.ac.in</code> and your CC user id and password, and log in.</li>
+  <li>In the right half, go to <code>/www/blohani/www/</code>. In the left half, open the website folder on your computer.</li>
+  <li>Drag the files that the editor listed from left to right, into the same folder as on your computer. For example, <code>data/team.json</code> goes into <code>data</code>. Choose <b>Yes</b> when asked to replace the old file.</li>
+  <li>Check the result at <a href="https://home.iitk.ac.in/~blohani" target="_blank" rel="noopener">home.iitk.ac.in/~blohani</a>.</li>
+  <li>In the editor, press <b>I have uploaded them</b>. If you press <b>OK</b> instead, the same files are listed again after the next save, so nothing is forgotten.</li>
+</ol>
+<div class="note">
+  <h3>Only the first time</h3>
+  <ul>
+    <li>First copy everything that is on the server now into a separate folder on your computer. You can then always go back to the old website.</li>
+    <li>Upload the whole website folder: <code>css</code>, <code>data</code>, <code>js</code> and all the pages ending in <code>.html</code>. Leave out <code>editor.html</code>, this guide, <code>.vscode</code> and <code>_backups</code>. They are only needed on your computer.</li>
+    <li>Do not delete the folders <code>Limulator</code> and <code>LASUtility</code> on the server. The Facilities page links to them.</li>
+    <li>If you cannot log in, or the folder does not exist, write to Mr. Prajwal Bajpai at the Computer Centre: <a href="mailto:prajwalb@iitk.ac.in">prajwalb@iitk.ac.in</a>.</li>
+  </ul>
+</div>
+
+<h2 id="problems">If something goes wrong</h2>
+<table>
+  <tr><th>What you see</th><th>What to do</th></tr>
+  <tr><td>A wrong change was saved</td><td>In the editor open <b>Older versions</b>, find the file and the time, and press <b>Bring back</b>. Then press <b>Save</b> and upload the file again.</td></tr>
+  <tr><td>The website still shows the old content</td><td>Press Ctrl+F5. If nothing changes, check in WinSCP that the file is in the right folder and has today's date.</td></tr>
+  <tr><td>A photo is missing online</td><td>Upload it as well. Photos are in <code>data/photos</code>. Capital letters in the file name must match exactly.</td></tr>
+  <tr><td>The editor reports a typing mistake on a line</td><td>Somebody has changed the file by hand. The editor has already repaired it. Check that nothing is missing, then press <b>Save</b>.</td></tr>
+  <tr><td>"You opened this page directly from a folder"</td><td>This is normal for pages opened on your own computer. Use <b>Preview</b> in the editor instead.</td></tr>
+  <tr><td>Several pages look broken</td><td>Upload the whole website folder again. The copy on your computer is the original, so keep a second copy of it somewhere safe.</td></tr>
+</table>
+
+<h2 id="by-hand">Editing the files by hand</h2>
+<p>This is optional. Every file in <code>data</code> can also be opened and changed in Notepad.</p>
+<table>
+  <tr><th>File</th><th>What it contains</th></tr>
+  <tr><td><code>team.json</code></td><td>Professor, fellows and postdocs, students and alumni</td></tr>
+  <tr><td><code>publications.json</code></td><td>Google Scholar figures, journal and conference papers, patents, books</td></tr>
+  <tr><td><code>projects.json</code></td><td>Projects, national impact, companies</td></tr>
+  <tr><td><code>news.json</code></td><td>News, events, workshops</td></tr>
+  <tr><td><code>collaborations.json</code></td><td>Government, industry and academic partners</td></tr>
+  <tr><td><code>facilities.json</code></td><td>Sensors, vehicles, datasets, computing, software</td></tr>
+  <tr><td><code>lab.json</code></td><td>Research areas and groups, the figures on the home page</td></tr>
+  <tr><td><code>site.json</code></td><td>Email, phone, address, page headings and texts, footer</td></tr>
+</table>
+<p>To add an entry, copy an existing one including its <code>{</code> and <code>}</code>, paste it below, and change the text between the straight quotes. Put a comma between two entries. Afterwards open <code>editor.html</code> once: it names the file and the line of any typing mistake. A small slip, such as a missing comma, does not take the page down.</p>
+
+<h3>A student</h3>
+<pre data-file="team.json" data-list="students">{
+  "name": "Full Name",
+  "degree": "PhD",
+  "status": "current",
+  "topic": "Research topic",
+  "co_guide": "",
+  "photo": "data/photos/full-name.jpg",
+  "email": "name@iitk.ac.in",
+  "linkedin": "",
+  "website": ""
+}</pre>
+<p>When the student graduates, change <code>"current"</code> to <code>"alumni"</code> in the same entry and add these two lines. The website moves the student by itself.</p>
+<pre>  "year": "2027",
+  "affiliation": "Assistant Professor, IIT Guwahati",</pre>
+<p>A fellow or postdoc who has left the lab gets the line <code>"status": "past"</code>.</p>
+
+<h3>A journal paper</h3>
+<pre data-file="publications.json" data-list="journal">{
+  "year": 2027,
+  "authors": "Lohani, B., and Winter, S.",
+  "title": "Title of the paper",
+  "journal": "Name of the journal, volume, pages",
+  "doi": "10.1000/example"
+}</pre>
+<p>A conference paper has <code>"venue"</code> instead of <code>"journal"</code>, a book has <code>"publisher"</code>.</p>
+
+<h3>A project</h3>
+<pre data-file="projects.json" data-list="projects">{
+  "period": "2027–2029",
+  "sponsor": "DST",
+  "title": "Title of the project",
+  "amount": "₹26.50 Lakh",
+  "status": "ongoing"
+}</pre>
+<p>When it ends, change <code>"ongoing"</code> to <code>"completed"</code>.</p>
+
+<h3>A news item</h3>
+<pre data-file="news.json" data-list="news">{
+  "date": "2027-01",
+  "category": "Award",
+  "text": "What happened, in one or two sentences.",
+  "link": ""
+}</pre>
+
+<h3>For a web developer</h3>
+<p>The page layouts are in the <code>.html</code> files and <code>css/style.css</code>, and <code>js/pages.js</code> fills them from the data. The moving scans on the home page are in <code>js/scan.js</code>; a browser that cannot show them keeps the still pictures. After changing a <code>.js</code> or <code>.css</code> file, raise the number in <code>?v=7</code> in all <code>.html</code> files, or returning visitors keep the old version. A new field for the editor is one line in <code>SECTIONS</code> in <code>js/editor.js</code>.</p>
+
+</main>
+</body>
+</html>

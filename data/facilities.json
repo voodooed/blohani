@@ -4,32 +4,32 @@
       "name": "Terrestrial Laser Scanners (TLS)",
       "category": "Terrestrial LiDAR",
       "specs": "Equipped with state-of-the-art TLS systems including RIEGL, Optech ILRIS 3D, and FARO FocusS sensors for high-precision, millimeter-accuracy 3D documentation, heritage preservation, and forestry morphology.",
-      "image": "tls-scanner.jpg"
+      "image": ""
     },
     {
       "name": "Mobile & UAV LiDAR Sensors",
       "category": "Mobile & Aerial LiDAR",
       "specs": "Features lightweight Velodyne Puck LiDAR sensors and Trimble V10 Imaging Rovers, integrated with microdrones and mobile platforms for mapping dynamic urban environments and extracting road geometry.",
-      "image": "uav-lidar.jpg"
+      "image": ""
     },
     {
       "name": "Geodetic & GNSS Infrastructure",
       "category": "Positioning & Navigation",
       "specs": "Hosts an IGS-standard Continuously Operating Reference Station (CORS) with Trimble Alloy GNSS receivers and Choke Ring Antennas. Fleet includes Trimble R10/R8/R4 GNSS receivers and Trimble S8/S5 Robotic Total Stations.",
-      "image": "gnss-station.jpg"
+      "image": ""
     },
     {
       "name": "Precision Gravimeters",
       "category": "Geodesy & Gravity",
       "specs": "High-precision terrestrial gravity measurement utilizing Autograv CG-6 and gPhone Mg LaCoste gravimeters for advanced geoid modeling and earth system dynamics.",
-      "image": "gravimeter.jpg"
+      "image": ""
     }
   ],
   "vehicles": [
     {
       "name": "Mobile Mapping System (MMS) Vehicle",
       "description": "A custom-configured survey vehicle serving as a land-based mobile mapping platform. Integrated with laser scanners, high-grade IMUs, and GPS/GNSS receivers to capture complex roadway environments, pole-like structures, and urban feature data at highway speeds.",
-      "image": "mms-vehicle.jpg"
+      "image": ""
     }
   ],
   "datasets": [
